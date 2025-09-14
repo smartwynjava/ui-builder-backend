@@ -1,0 +1,322 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x0000000075bce013, pid=1564, tid=0x00000000000004a0
+#
+# JRE version: Java(TM) SE Runtime Environment (8.0_211-b12) (build 1.8.0_211-b12)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.211-b12 mixed mode windows-amd64 compressed oops)
+# Problematic frame:
+# V  [jvm.dll+0xfe013]
+#
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   http://bugreport.java.com/bugreport/crash.jsp
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000014dd7800):  VMThread [stack: 0x0000000015e70000,0x0000000015f70000] [id=1184]
+
+siginfo: ExceptionCode=0xc0000005, reading address 0xffffffffffffffff
+
+Registers:
+RAX=0x0000000000000019, RBX=0x0000000015f6f570, RCX=0x0000000015f6f570, RDX=0xffffffffffffca99
+RSP=0x0000000015f6f320, RBP=0x0000000015f6f390, RSI=0x0000000015f6f570, RDI=0x0000000000000099
+R8 =0x0000000000000019, R9 =0x0000000014ce55a0, R10=0x03ffffffffffff2a, R11=0x00000000148ff360
+R12=0x0000000000000000, R13=0x0000000075bcdff0, R14=0x0000000000000080, R15=0x0000000000000001
+RIP=0x0000000075bce013, EFLAGS=0x0000000000010a02
+
+Top of Stack: (sp=0x0000000015f6f320)
+0x0000000015f6f320:   0000000015f6f570 0000000015f6f390
+0x0000000015f6f330:   0000000000000080 00007ff80b689e81
+0x0000000015f6f340:   0000000015f6f570 0000000075bcfdf9
+0x0000000015f6f350:   ffffffff000019ca 0000000015f6f570
+0x0000000015f6f360:   0000000015f6f570 0000000075bcf8d6
+0x0000000015f6f370:   0000000015f6f3e0 0000000015f6f3d9
+0x0000000015f6f380:   00000000ffffff75 0000000075bcf8d6
+0x0000000015f6f390:   00000000000003d8 0000000014ce58d8
+0x0000000015f6f3a0:   0000000000000000 0000000000000099
+0x0000000015f6f3b0:   0000000014dd7800 0000000075bd0884
+0x0000000015f6f3c0:   0000000015f6f570 0000000000000000
+0x0000000015f6f3d0:   0000000000000080 000000000000007f
+0x0000000015f6f3e0:   00000000148ff408 0000000014dd7800
+0x0000000015f6f3f0:   0000008300000080 00000099000000b4
+0x0000000015f6f400:   0000000017340000 0000000000000099
+0x0000000015f6f410:   0000000000000003 00000000000003d8 
+
+Instructions: (pc=0x0000000075bce013)
+0x0000000075bcdff3:   83 ec 20 4c 8b 89 90 00 00 00 48 63 d2 48 8b d9
+0x0000000075bce003:   0f b6 c2 4c 8b d2 24 3f 49 c1 ea 06 44 0f b6 c0
+0x0000000075bce013:   4b 8b 04 d1 4c 0f a3 c0 72 0f 48 83 c1 70 41 b0
+0x0000000075bce023:   01 e8 c7 8c 17 00 ff 43 6c 48 83 c4 20 5b c3 cc 
+
+
+Register to memory mapping:
+
+RAX=0x0000000000000019 is an unknown value
+RBX=0x0000000015f6f570 is an unknown value
+RCX=0x0000000015f6f570 is an unknown value
+RDX=0xffffffffffffca99 is an unknown value
+RSP=0x0000000015f6f320 is an unknown value
+RBP=0x0000000015f6f390 is an unknown value
+RSI=0x0000000015f6f570 is an unknown value
+RDI=0x0000000000000099 is an unknown value
+R8 =0x0000000000000019 is an unknown value
+R9 =0x0000000014ce55a0 is an unknown value
+R10=0x03ffffffffffff2a is an unknown value
+R11=0x00000000148ff360 is pointing into metadata
+R12=0x0000000000000000 is an unknown value
+R13=0x0000000075bcdff0 is an unknown value
+R14=0x0000000000000080 is an unknown value
+R15=0x0000000000000001 is an unknown value
+
+
+Stack: [0x0000000015e70000,0x0000000015f70000],  sp=0x0000000015f6f320,  free space=1020k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0xfe013]
+V  [jvm.dll+0xffdf9]
+V  [jvm.dll+0x100884]
+V  [jvm.dll+0x103c64]
+V  [jvm.dll+0xc511e]
+V  [jvm.dll+0xc57a8]
+V  [jvm.dll+0xc58da]
+V  [jvm.dll+0xc5ad8]
+V  [jvm.dll+0x10fada]
+V  [jvm.dll+0x12d4bf]
+V  [jvm.dll+0x1bf7cf]
+V  [jvm.dll+0x24d5f7]
+V  [jvm.dll+0x24c896]
+V  [jvm.dll+0x24cd31]
+V  [jvm.dll+0x24cf4e]
+V  [jvm.dll+0x29fc6a]
+C  [msvcr100.dll+0x21d9f]
+C  [msvcr100.dll+0x21e3b]
+C  [KERNEL32.DLL+0x17bd4]
+C  [ntdll.dll+0x6ce51]
+
+VM_Operation (0x00000000168af490): GetOrSetLocal, mode: safepoint, requested by thread 0x0000000014e2a000
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x000000001752f800 JavaThread "JMX server connection timeout 17" daemon [_thread_blocked, id=5872, stack(0x00000000180b0000,0x00000000181b0000)]
+  0x0000000017506800 JavaThread "RMI Scheduler(0)" daemon [_thread_blocked, id=912, stack(0x0000000017fb0000,0x00000000180b0000)]
+  0x0000000017482800 JavaThread "RMI TCP Connection(idle)" daemon [_thread_blocked, id=9088, stack(0x0000000017eb0000,0x0000000017fb0000)]
+  0x00000000174dd000 JavaThread "RMI TCP Accept-0" daemon [_thread_in_native, id=6716, stack(0x0000000017bb0000,0x0000000017cb0000)]
+  0x0000000017027000 JavaThread "Service Thread" daemon [_thread_blocked, id=3092, stack(0x00000000179b0000,0x0000000017ab0000)]
+  0x0000000016f8d000 JavaThread "C1 CompilerThread2" daemon [_thread_blocked, id=4836, stack(0x00000000178b0000,0x00000000179b0000)]
+  0x0000000016f8c000 JavaThread "C2 CompilerThread1" daemon [_thread_blocked, id=6948, stack(0x00000000177b0000,0x00000000178b0000)]
+  0x0000000016f91800 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=8932, stack(0x00000000176b0000,0x00000000177b0000)]
+  0x0000000014e2f800 JavaThread "JDWP Command Reader" daemon [_thread_in_native, id=8976, stack(0x00000000169b0000,0x0000000016ab0000)]
+  0x0000000014e2e000 JavaThread "JDWP Event Helper Thread" daemon [_thread_blocked, id=8152, stack(0x00000000168b0000,0x00000000169b0000)]
+  0x0000000014e2a000 JavaThread "JDWP Transport Listener: dt_socket" daemon [_thread_blocked, id=7416, stack(0x00000000167b0000,0x00000000168b0000)]
+  0x0000000014e16800 JavaThread "Attach Listener" daemon [_thread_blocked, id=1396, stack(0x0000000016370000,0x0000000016470000)]
+  0x0000000014e13000 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=1172, stack(0x0000000016270000,0x0000000016370000)]
+  0x0000000014e00000 JavaThread "Finalizer" daemon [_thread_blocked, id=6880, stack(0x0000000016070000,0x0000000016170000)]
+  0x0000000002626000 JavaThread "Reference Handler" daemon [_thread_blocked, id=1240, stack(0x0000000015f70000,0x0000000016070000)]
+  0x0000000002537000 JavaThread "main" [_thread_blocked, id=5008, stack(0x0000000002400000,0x0000000002500000)]
+
+Other Threads:
+=>0x0000000014dd7800 VMThread [stack: 0x0000000015e70000,0x0000000015f70000] [id=1184]
+  0x0000000017045000 WatcherThread [stack: 0x0000000017ab0000,0x0000000017bb0000] [id=4480]
+
+VM state:at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x000000000252d160] Threads_lock - owner thread: 0x0000000014dd7800
+
+heap address: 0x00000000c1200000, size: 1006 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+Heap:
+ PSYoungGen      total 18944K, used 5851K [0x00000000eb100000, 0x00000000ec600000, 0x0000000100000000)
+  eden space 16384K, 20% used [0x00000000eb100000,0x00000000eb438328,0x00000000ec100000)
+  from space 2560K, 99% used [0x00000000ec100000,0x00000000ec37ec60,0x00000000ec380000)
+  to   space 2560K, 0% used [0x00000000ec380000,0x00000000ec380000,0x00000000ec600000)
+ ParOldGen       total 44032K, used 186K [0x00000000c1200000, 0x00000000c3d00000, 0x00000000eb100000)
+  object space 44032K, 0% used [0x00000000c1200000,0x00000000c122ebd8,0x00000000c3d00000)
+ Metaspace       used 9755K, capacity 9986K, committed 10240K, reserved 1058816K
+  class space    used 1151K, capacity 1241K, committed 1280K, reserved 1048576K
+
+Card table byte_map: [0x0000000011bb0000,0x0000000011db0000] byte_map_base: 0x00000000115a7000
+
+Marking Bits: (ParMarkBitMap*) 0x00000000762f5ce0
+ Begin Bits: [0x0000000012300000, 0x00000000132b8000)
+ End Bits:   [0x00000000132b8000, 0x0000000014270000)
+
+Polling page: 0x0000000000870000
+
+CodeCache: size=245760Kb used=2733Kb max_used=2735Kb free=243026Kb
+ bounds [0x00000000027f0000, 0x0000000002ab0000, 0x00000000117f0000]
+ total_blobs=1070 nmethods=716 adapters=275
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 81.846 Thread 0x0000000016f8d000  715       3       org.eclipse.jdt.launching.internal.org.objectweb.asm.SymbolTable::addConstantUtf8 (98 bytes)
+Event: 81.847 Thread 0x0000000016f8d000 nmethod 715 0x0000000002a99410 code [0x0000000002a99600, 0x0000000002a99df8]
+Event: 137.376 Thread 0x0000000016f8d000  716       1       java.net.NetworkInterface::access$000 (5 bytes)
+Event: 137.377 Thread 0x0000000016f8d000 nmethod 716 0x0000000002a8f810 code [0x0000000002a8f960, 0x0000000002a8fa50]
+Event: 152.989 Thread 0x0000000016f8d000  717       3       org.eclipse.jdt.launching.internal.org.objectweb.asm.ClassReader::readUtf (161 bytes)
+Event: 152.990 Thread 0x0000000016f8d000 nmethod 717 0x0000000002915b10 code [0x0000000002915ca0, 0x0000000002916168]
+Event: 152.992 Thread 0x0000000016f8d000  718       3       org.eclipse.jdt.launching.internal.org.objectweb.asm.ByteVector::putByte (39 bytes)
+Event: 152.992 Thread 0x0000000016f8d000 nmethod 718 0x0000000002a8f310 code [0x0000000002a8f480, 0x0000000002a8f6a8]
+Event: 152.993 Thread 0x0000000016f8d000  719       3       org.eclipse.jdt.launching.internal.org.objectweb.asm.ByteVector::putUTF8 (144 bytes)
+Event: 152.994 Thread 0x0000000016f8d000 nmethod 719 0x000000000293c9d0 code [0x000000000293cbc0, 0x000000000293d478]
+
+GC Heap History (2 events):
+Event: 13.787 GC heap before
+{Heap before GC invocations=1 (full 0):
+ PSYoungGen      total 18944K, used 16384K [0x00000000eb100000, 0x00000000ec600000, 0x0000000100000000)
+  eden space 16384K, 100% used [0x00000000eb100000,0x00000000ec100000,0x00000000ec100000)
+  from space 2560K, 0% used [0x00000000ec380000,0x00000000ec380000,0x00000000ec600000)
+  to   space 2560K, 0% used [0x00000000ec100000,0x00000000ec100000,0x00000000ec380000)
+ ParOldGen       total 44032K, used 0K [0x00000000c1200000, 0x00000000c3d00000, 0x00000000eb100000)
+  object space 44032K, 0% used [0x00000000c1200000,0x00000000c1200000,0x00000000c3d00000)
+ Metaspace       used 9594K, capacity 9754K, committed 9984K, reserved 1058816K
+  class space    used 1130K, capacity 1197K, committed 1280K, reserved 1048576K
+Event: 13.795 GC heap after
+Heap after GC invocations=1 (full 0):
+ PSYoungGen      total 18944K, used 2555K [0x00000000eb100000, 0x00000000ec600000, 0x0000000100000000)
+  eden space 16384K, 0% used [0x00000000eb100000,0x00000000eb100000,0x00000000ec100000)
+  from space 2560K, 99% used [0x00000000ec100000,0x00000000ec37ec60,0x00000000ec380000)
+  to   space 2560K, 0% used [0x00000000ec380000,0x00000000ec380000,0x00000000ec600000)
+ ParOldGen       total 44032K, used 186K [0x00000000c1200000, 0x00000000c3d00000, 0x00000000eb100000)
+  object space 44032K, 0% used [0x00000000c1200000,0x00000000c122ebd8,0x00000000c3d00000)
+ Metaspace       used 9594K, capacity 9754K, committed 9984K, reserved 1058816K
+  class space    used 1130K, capacity 1197K, committed 1280K, reserved 1048576K
+}
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (4 events):
+Event: 50.622 Thread 0x0000000014dd7800 redefined class name=com.uibuilder.testing.FunctionSeprator, count=1
+Event: 64.279 Thread 0x0000000014dd7800 redefined class name=com.uibuilder.testing.FunctionSeprator, count=2
+Event: 81.853 Thread 0x0000000014dd7800 redefined class name=com.uibuilder.testing.FunctionSeprator, count=3
+Event: 153.003 Thread 0x0000000014dd7800 redefined class name=com.uibuilder.testing.FunctionSeprator, count=4
+
+Internal exceptions (10 events):
+Event: 24.274 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/context/support/LiveBeansView> (0x00000000eb3288b8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp, line 210
+Event: 24.281 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/boot/actuate/endpoint/jmx/EndpointMBean> (0x00000000eb386f30) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp
+Event: 24.284 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/boot/actuate/endpoint/jmx/DataEndpointMBean> (0x00000000eb3a7df0) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary
+Event: 24.289 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/context/support/LiveBeansView> (0x00000000eb3c8d28) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp, line 210
+Event: 24.289 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/boot/actuate/endpoint/jmx/EndpointMBean> (0x00000000eb3c9090) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp
+Event: 24.289 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/boot/actuate/endpoint/jmx/DataEndpointMBean> (0x00000000eb3c95e8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary
+Event: 24.289 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/context/support/LiveBeansView> (0x00000000eb3c9b28) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp, line 210
+Event: 24.290 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/boot/actuate/endpoint/jmx/EndpointMBean> (0x00000000eb3c9e80) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp
+Event: 24.290 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/boot/actuate/endpoint/jmx/DataEndpointMBean> (0x00000000eb3ca3c8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary
+Event: 24.290 Thread 0x0000000017482800 Exception <a 'java/lang/ClassNotFoundException': org/springframework/context/support/LiveBeansView> (0x00000000eb3ca8f8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u211\12973\hotspot\src\share\vm\classfile\systemDictionary.cpp, line 210
+
+Events (10 events):
+Event: 176.799 Executing VM operation: GetCurrentContendedMonitor done
+Event: 176.799 Executing VM operation: GetOwnedMonitorInfo
+Event: 176.799 Executing VM operation: GetOwnedMonitorInfo done
+Event: 176.800 Executing VM operation: GetCurrentContendedMonitor
+Event: 176.800 Executing VM operation: GetCurrentContendedMonitor done
+Event: 176.802 Executing VM operation: GetCurrentContendedMonitor
+Event: 176.802 Executing VM operation: GetCurrentContendedMonitor done
+Event: 176.802 Executing VM operation: GetOwnedMonitorInfo
+Event: 176.802 Executing VM operation: GetOwnedMonitorInfo done
+Event: 196.604 Executing VM operation: GetOrSetLocal
+
+
+Dynamic libraries:
+0x00007ff6fb2d0000 - 0x00007ff6fb307000 	C:\Program Files\Java\jre1.8.0_211\bin\javaw.exe
+0x00007ff80b640000 - 0x00007ff80b830000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ff80a710000 - 0x00007ff80a7c2000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ff809370000 - 0x00007ff809613000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ff80ad80000 - 0x00007ff80ae23000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ff809770000 - 0x00007ff80980e000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ff80aa60000 - 0x00007ff80aaf7000 	C:\WINDOWS\System32\sechost.dll
+0x00007ff809c40000 - 0x00007ff809d60000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ff809d70000 - 0x00007ff809f04000 	C:\WINDOWS\System32\USER32.dll
+0x00007ff809620000 - 0x00007ff809641000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff80b520000 - 0x00007ff80b546000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ff8090e0000 - 0x00007ff809274000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ff809650000 - 0x00007ff8096ee000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff808fe0000 - 0x00007ff8090da000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffffc1f0000 - 0x00007ffffc475000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.18362.778_none_e6c6b761130d4fb8\COMCTL32.dll
+0x00007ff809870000 - 0x00007ff809ba6000 	C:\WINDOWS\System32\combase.dll
+0x00007ff809280000 - 0x00007ff809300000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ff80a8b0000 - 0x00007ff80a8de000 	C:\WINDOWS\System32\IMM32.DLL
+0x00000000767c0000 - 0x0000000076892000 	C:\Program Files\Java\jre1.8.0_211\bin\msvcr100.dll
+0x0000000075ad0000 - 0x0000000076375000 	C:\Program Files\Java\jre1.8.0_211\bin\server\jvm.dll
+0x00007ff809d60000 - 0x00007ff809d68000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ff807010000 - 0x00007ff807019000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ff809bd0000 - 0x00007ff809c3f000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ff8059e0000 - 0x00007ff805a04000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffffc680000 - 0x00007ffffc68a000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ff8059b0000 - 0x00007ff8059dd000 	C:\WINDOWS\SYSTEM32\WINMMBASE.dll
+0x00007ff809300000 - 0x00007ff80934a000 	C:\WINDOWS\System32\cfgmgr32.dll
+0x00007ff8020d0000 - 0x00007ff8020df000 	C:\Program Files\Java\jre1.8.0_211\bin\verify.dll
+0x00007fffef890000 - 0x00007fffef8b9000 	C:\Program Files\Java\jre1.8.0_211\bin\java.dll
+0x00007ff804070000 - 0x00007ff8040a5000 	C:\Program Files\Java\jre1.8.0_211\bin\jdwp.dll
+0x00007ff804170000 - 0x00007ff804178000 	C:\Program Files\Java\jre1.8.0_211\bin\npt.dll
+0x00007fffef860000 - 0x00007fffef883000 	C:\Program Files\Java\jre1.8.0_211\bin\instrument.dll
+0x00007ffff1140000 - 0x00007ffff1156000 	C:\Program Files\Java\jre1.8.0_211\bin\zip.dll
+0x00007ff80ae30000 - 0x00007ff80b515000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007ff80a9b0000 - 0x00007ff80aa59000 	C:\WINDOWS\System32\shcore.dll
+0x00007ff8085d0000 - 0x00007ff808d50000 	C:\WINDOWS\System32\windows.storage.dll
+0x00007ff8085a0000 - 0x00007ff8085c3000 	C:\WINDOWS\System32\profapi.dll
+0x00007ff808530000 - 0x00007ff80857a000 	C:\WINDOWS\System32\powrprof.dll
+0x00007ff808500000 - 0x00007ff808510000 	C:\WINDOWS\System32\UMPDC.dll
+0x00007ff80ac50000 - 0x00007ff80aca2000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007ff808510000 - 0x00007ff808521000 	C:\WINDOWS\System32\kernel.appcore.dll
+0x00007ff809350000 - 0x00007ff809367000 	C:\WINDOWS\System32\cryptsp.dll
+0x00007ff804160000 - 0x00007ff804169000 	C:\Program Files\Java\jre1.8.0_211\bin\dt_socket.dll
+0x00007ffff6230000 - 0x00007ffff6246000 	C:\WINDOWS\system32\napinsp.dll
+0x00007ffff6210000 - 0x00007ffff622a000 	C:\WINDOWS\system32\pnrpnsp.dll
+0x00007ff807d10000 - 0x00007ff807d77000 	C:\WINDOWS\System32\mswsock.dll
+0x00007ff807a60000 - 0x00007ff807b2a000 	C:\WINDOWS\SYSTEM32\DNSAPI.dll
+0x00007ff80ab00000 - 0x00007ff80ab08000 	C:\WINDOWS\System32\NSI.dll
+0x00007ff807a20000 - 0x00007ff807a5a000 	C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL
+0x00007ffff6200000 - 0x00007ffff620e000 	C:\WINDOWS\System32\winrnr.dll
+0x00007ff804050000 - 0x00007ff80406c000 	C:\WINDOWS\system32\NLAapi.dll
+0x00007ffff61e0000 - 0x00007ffff61f5000 	C:\WINDOWS\system32\wshbth.dll
+0x00007ffffd640000 - 0x00007ffffd6b7000 	C:\WINDOWS\System32\fwpuclnt.dll
+0x00007ff808e60000 - 0x00007ff808e86000 	C:\WINDOWS\System32\bcrypt.dll
+0x00007ffffb910000 - 0x00007ffffb91a000 	C:\Windows\System32\rasadhlp.dll
+0x00007ffff1070000 - 0x00007ffff108a000 	C:\Program Files\Java\jre1.8.0_211\bin\net.dll
+0x00007ffff87e0000 - 0x00007ffff89b5000 	C:\WINDOWS\SYSTEM32\urlmon.dll
+0x00007ffff8c90000 - 0x00007ffff8f36000 	C:\WINDOWS\SYSTEM32\iertutil.dll
+0x00007ff807ee0000 - 0x00007ff807eec000 	C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL
+0x00007ff8056d0000 - 0x00007ff8056dd000 	C:\Program Files\Java\jre1.8.0_211\bin\management.dll
+0x00007ffff0fd0000 - 0x00007ffff0fe2000 	C:\Program Files\Java\jre1.8.0_211\bin\nio.dll
+0x00007ff807880000 - 0x00007ff8078b3000 	C:\WINDOWS\system32\rsaenh.dll
+0x00007ff808420000 - 0x00007ff808445000 	C:\WINDOWS\SYSTEM32\USERENV.dll
+0x00007ffffd760000 - 0x00007ffffd776000 	C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL
+0x00007ffffdbb0000 - 0x00007ffffdbcc000 	C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL
+0x00007ff806df0000 - 0x00007ff806fe4000 	C:\WINDOWS\SYSTEM32\dbghelp.dll
+
+VM Arguments:
+jvm_args: -agentlib:jdwp=transport=dt_socket,suspend=y,address=localhost:50004 -javaagent:F:\spring-tool-suite-4-4.2.2.RELEASE-e4.11.0-win32.win32.x86_64\sts-4.2.2.RELEASE\configuration\org.eclipse.osgi\243\0\.cp\lib\javaagent-shaded.jar -Dfile.encoding=UTF-8 
+java_command: com.uibuilder.testing.FunctionSeprator
+java_class_path (initial): C:\Users\Ujjwal kumar\Music\uibuilder\git clone\oldcodes\target\classes;C:\Users\Ujjwal kumar\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\2.2.2.RELEASE\spring-boot-starter-data-jpa-2.2.2.RELEASE.jar;C:\Users\Ujjwal kumar\.m2\repository\org\springframework\boot\spring-boot-starter-aop\2.2.2.RELEASE\spring-boot-starter-aop-2.2.2.RELEASE.jar;C:\Users\Ujjwal kumar\.m2\repository\org\aspectj\aspectjweaver\1.9.5\aspectjweaver-1.9.5.jar;C:\Users\Ujjwal kumar\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\2.2.2.RELEASE\spring-boot-starter-jdbc-2.2.2.RELEASE.jar;C:\Users\Ujjwal kumar\.m2\repository\com\zaxxer\HikariCP\3.4.1\HikariCP-3.4.1.jar;C:\Users\Ujjwal kumar\.m2\repository\org\springframework\spring-jdbc\5.2.2.RELEASE\spring-jdbc-5.2.2.RELEASE.jar;C:\Users\Ujjwal kumar\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.1\jakarta.activation-api-1.2.1.jar;C:\Users\Ujjwal kumar\.m2\repository\jakarta\persistence\jakarta.persistence-api\2.2.3\jakarta.persistence-api-2.2.3.jar;C:\Users\Ujjwal kumar\.m2\repository\jakarta\transaction\jakarta.transaction-api\1.3.3\jakarta.transaction-api-1.3.3.jar;C:\Users\Ujjwal kumar\.m2\repository\org\hibernate\hibernate-core\5.4.9.Final\hibernate-core-5.4.9.Final.jar;C:\Users\Ujjwal kumar\.m2\repository\org\jboss\logging\jboss-logging\3.4.1.Final\jboss-logging-3.4.1.Final.jar;C:\Users\Ujjwal kumar\.m2\repository\org\javassist\javassist\3.24.0-GA\javassist-3.24.0-GA.jar;C:\Users\Ujjwal kumar\.m2\repository\net\bytebuddy\byte-buddy\1.10.4\byte-buddy-1.10.4.jar;C:\Users\Ujjwal kumar\.m2\repository\antlr\antlr\2.7.7\antlr-2.7.7.jar;C:\Users\Ujjwal kumar\.m2\repository\org\jboss\jandex\2.1.1.Final\jandex-2.1.1.Final.jar;C:\Users\Ujjwal kumar\.m2\repository\org\dom4j\dom4j\2.1.1\dom4j-2.1.1.jar;C:\Users\Ujjwal kumar\.m2\repository\org\hibernate\common\hibernate-commons-annotations\5.1.0.Final\hibernate-commons-annotations-5.1.0.Final.jar;C:\Users\Ujjwal kumar\.m2\
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk1.8.0_211
+PATH=C:/Program Files/Java/jre1.8.0_211/bin/server;C:/Program Files/Java/jre1.8.0_211/bin;C:/Program Files/Java/jre1.8.0_211/lib/amd64;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Dart\dart-sdk\bin;F:\flutter_windows_v1.12.13+hotfix.7-stable\flutter\bin;C:\Program Files\Java\jdk1.8.0_211\bin;C:\Program Files\nodejs\;C:\Users\Ujjwal kumar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Ujjwal kumar\AppData\Roaming\npm;;F:\spring-tool-suite-4-4.2.2.RELEASE-e4.11.0-win32.win32.x86_64\sts-4.2.2.RELEASE;
+USERNAME=Ujjwal kumar
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 61 Stepping 4, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 18362 (10.0.18362.778)
+
+CPU:total 4 (initial active 4) (2 cores per cpu, 2 threads per core) family 6 model 61 stepping 4, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 4113068k(777484k free), swap 9618092k(4726664k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.211-b12) for windows-amd64 JRE (1.8.0_211-b12), built on Apr  1 2019 20:53:26 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Wed May 13 14:00:03 2020
+timezone: India Standard Time
+elapsed time: 196 seconds (0d 0h 3m 16s)
+
